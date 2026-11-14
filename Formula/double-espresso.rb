@@ -1,8 +1,8 @@
 class DoubleEspresso < Formula
   desc "Menu bar toggle that keeps your Mac awake with the lid closed"
   homepage "https://github.com/antonitz/double-espresso"
-  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "61a81d46d9c8709eb216235e3ed8fceea3e0b09cd4989f944cbd68623cb97cc8"
+  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "00691148ed88a11d52b48b342304bcddc574a648a24644485779f8f016598993"
   license "MIT"
 
   depends_on :macos
