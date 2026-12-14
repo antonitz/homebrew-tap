@@ -1,8 +1,8 @@
 class DoubleEspresso < Formula
   desc "Keeps your Mac awake with the lid closed, or only while AI agents work"
   homepage "https://github.com/antonitz/double-espresso"
-  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "a357d884bee9c05c75c8bfc42b8ded61d7ae6e5bbd6366c6a5f4b4ae0f523776"
+  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.4.1.tar.gz"
+  sha256 "dd9e673a5354420ba2f745ee4a96da398412ae991296a0f4bbd33aed84869e29"
   license "MIT"
 
   depends_on :macos
