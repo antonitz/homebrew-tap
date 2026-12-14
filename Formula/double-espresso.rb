@@ -1,8 +1,8 @@
 class DoubleEspresso < Formula
   desc "Keeps your Mac awake with the lid closed, or only while AI agents work"
   homepage "https://github.com/antonitz/double-espresso"
-  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "36994a9765a4fe37648ae11b3caea4fa695184cbb07e3978e89a7ab6c480644b"
+  url "https://github.com/antonitz/double-espresso/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "a357d884bee9c05c75c8bfc42b8ded61d7ae6e5bbd6366c6a5f4b4ae0f523776"
   license "MIT"
 
   depends_on :macos
@@ -31,6 +31,10 @@ class DoubleEspresso < Formula
 
       New in 1.3: Codex support, phone alerts and timers. If you use agent mode,
       open the panel and click "Update..." to add the new hooks.
+
+      New in 1.4: approve Codex prompts from your phone. Needs Tailscale on the
+      Mac and phone, with HTTPS certificates enabled for your tailnet. Turn on
+      "Approve from my phone" in the panel.
 
       To remove everything (sudoers rule, watchdog, Claude Code hooks):
         double-espresso-uninstall
